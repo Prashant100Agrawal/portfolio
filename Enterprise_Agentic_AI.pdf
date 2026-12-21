@@ -1,0 +1,251 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [8 0 R 10 0 R 12 0 R 14 0 R 19 0 R] /Count 5 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Times-Bold >>
+endobj
+7 0 obj
+<< /Length 3554 >>
+stream
+1.0 1.0 1.0 rg 0 0 595 842 re f
+BT /F2 10 Tf 0.0 0.431 0.412 rg 48 799 Td (PRASHANT AGRAWAL     /     AI ENGINEERING                                      WHITE PAPER) Tj ET
+BT /F4 25 Tf 0.063 0.169 0.259 rg 48 741 Td (Enterprise agentic AI architecture) Tj ET
+BT /F2 14 Tf 0.0 0.431 0.412 rg 48 712 Td (Evidence review with LangGraph, RAG and MCP) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 682 Td (An auditor needs to know whether a purchase had the required approval when it was) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 665.4 Td (placed. A search system can find the policy. Answering the question also requires) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 648.8 Td (the order date, the policy version in force and a matching approval record.) Tj ET
+BT /F2 16 Tf 0.063 0.169 0.259 rg 48 608.2 Td (The design decision) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 585.2 Td (Use a bounded workflow for evidence collection. Let the model interpret a) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 568.6 Td (question and draft a cited explanation. Give deterministic code responsibility) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 552.0 Td (for permissions, date comparisons and threshold checks. A reviewer decides) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 535.4 Td (whether to record an exception.) Tj ET
+BT /F2 16 Tf 0.063 0.169 0.259 rg 48 494.79999999999995 Td (A worked example) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 471.79999999999995 Td (Consider a fictional purchase order, PO-1842, for INR 125,000 on 14 May. The) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 455.19999999999993 Td (policy effective that day requires finance approval before purchase for orders) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 438.5999999999999 Td (above INR 100,000. The approval register shows a finance entry dated 16 May.) Tj ET
+BT /F3 11 Tf 0.0 0.431 0.412 rg 48 412.9999999999999 Td (14 May    Purchase recorded             INR 125,000) Tj ET
+BT /F3 11 Tf 0.0 0.431 0.412 rg 48 396.9999999999999 Td (16 May    Finance approval recorded     Two days later) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 374.9999999999999 Td (The register establishes a late entry. It cannot establish that no earlier) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 358.39999999999986 Td (authorization exists elsewhere. The proposed response should identify this gap) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 341.79999999999984 Td (and request contemporaneous evidence before the reviewer closes the case.) Tj ET
+BT /F2 16 Tf 0.063 0.169 0.259 rg 48 301.1999999999998 Td (What the reviewer receives) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 278.1999999999998 Td (The package contains a timeline, the applicable policy clause, source references) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 261.5999999999998 Td (for both dates and a request for the missing record. Every claim must be) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 244.99999999999977 Td (traceable to evidence the reviewer is allowed to inspect.) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 219.39999999999975 Td (This reference design uses synthetic records. The evaluation criteria and) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 202.79999999999973 Td (examples below are proposed engineering checks. They do not describe measured) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 186.1999999999997 Td (client results.) Tj ET
+BT /F2 9 Tf 0.0 0.431 0.412 rg 48 32 Td (ENTERPRISE AGENTIC AI    /    DESIGN AND OPERATIONS) Tj ET
+BT /F2 10 Tf 0.063 0.169 0.259 rg 510 32 Td (01 / 05) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 7 0 R /Annots [] >>
+endobj
+9 0 obj
+<< /Length 3752 >>
+stream
+1.0 1.0 1.0 rg 0 0 595 842 re f
+BT /F2 10 Tf 0.0 0.431 0.412 rg 48 799 Td (PRASHANT AGRAWAL     /     AI ENGINEERING                                      WHITE PAPER) Tj ET
+BT /F4 25 Tf 0.063 0.169 0.259 rg 48 741 Td (How the workflow makes a decision) Tj ET
+BT /F2 14 Tf 0.0 0.431 0.412 rg 48 712 Td (One case record connects retrieval, tools and human review) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 682 Td (LangGraph coordinates the workflow. Retrieval-augmented generation \(RAG\) supplies) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 665.4 Td (policy passages. The Model Context Protocol \(MCP\) provides a common interface to) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 648.8 Td (tools that read business records. Each component has a distinct responsibility.) Tj ET
+BT /F2 16 Tf 0.063 0.169 0.259 rg 48 608.2 Td (1    Establish the case boundary) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 585.2 Td (The application authenticates the user and resolves the permitted engagement. It) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 568.6 Td (creates a case ID and a separate workflow thread. The server supplies the) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 552.0 Td (engagement scope to every query. Text from a user or document cannot expand that) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 535.4 Td (scope.) Tj ET
+BT /F2 16 Tf 0.063 0.169 0.259 rg 48 494.79999999999995 Td (2    Retrieve and compare) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 471.79999999999995 Td (Load the order through a read-only tool. Use its transaction date to select the) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 455.19999999999993 Td (effective policy. Fetch the approval history, then compare signed timestamps in a) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 438.5999999999999 Td (common time zone. A missing time zone sends the case to review if sequence) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 421.9999999999999 Td (matters.) Tj ET
+BT /F3 11 Tf 0.0 0.431 0.412 rg 48 396.39999999999986 Td (Inputs      Order ID, user scope, as-of date) Tj ET
+BT /F3 11 Tf 0.0 0.431 0.412 rg 48 380.39999999999986 Td (Evidence    Source IDs, versions, timestamps, policy clause) Tj ET
+BT /F3 11 Tf 0.0 0.431 0.412 rg 48 364.39999999999986 Td (Decision    Supported, conflicting or insufficient evidence) Tj ET
+BT /F3 11 Tf 0.0 0.431 0.412 rg 48 348.39999999999986 Td (Review      Reviewer ID, proposed action, decision, revision) Tj ET
+BT /F2 16 Tf 0.063 0.169 0.259 rg 48 311.39999999999986 Td (3    Pause before the external action) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 288.39999999999986 Td (Persist workflow state using a durable checkpointer. A LangGraph interrupt pauses) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 271.79999999999984 Td (the case for a reviewer. Resume the same thread with the decision. A resumed node) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 255.19999999999982 Td (may run from its beginning, so keep writes outside the portion that can replay.) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 238.5999999999998 Td ([1, 2]) Tj ET
+BT /F2 16 Tf 0.063 0.169 0.259 rg 48 197.99999999999977 Td (4    Recheck the evidence) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 174.99999999999977 Td (Before recording a decision, compare the current source versions with the) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 158.39999999999975 Td (reviewed versions. If either changed, invalidate the approval and present a fresh) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 141.79999999999973 Td (comparison. Otherwise, write once and store the receipt with the case.) Tj ET
+BT /F2 9 Tf 0.0 0.431 0.412 rg 48 32 Td (ENTERPRISE AGENTIC AI    /    DESIGN AND OPERATIONS) Tj ET
+BT /F2 10 Tf 0.063 0.169 0.259 rg 510 32 Td (02 / 05) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 9 0 R /Annots [] >>
+endobj
+11 0 obj
+<< /Length 3732 >>
+stream
+1.0 1.0 1.0 rg 0 0 595 842 re f
+BT /F2 10 Tf 0.0 0.431 0.412 rg 48 799 Td (PRASHANT AGRAWAL     /     AI ENGINEERING                                      WHITE PAPER) Tj ET
+BT /F4 25 Tf 0.063 0.169 0.259 rg 48 741 Td (How evidence supports each claim) Tj ET
+BT /F2 14 Tf 0.0 0.431 0.412 rg 48 712 Td (A policy search and a transaction lookup answer different questions) Tj ET
+BT /F2 16 Tf 0.063 0.169 0.259 rg 48 667 Td (Retrieve the policy that applied on the order date) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 644 Td (Split policy documents at clause boundaries. Retain the document ID, section,) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 627.4 Td (version, effective dates, access rules and a source link. Narrow the search to) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 610.8 Td (permitted versions before ranking. Use an exclusive end date so adjacent) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 594.2 Td (revisions do not overlap.) Tj ET
+BT /F3 11 Tf 0.0 0.431 0.412 rg 48 568.6 Td (effective_from <= order_date) Tj ET
+BT /F3 11 Tf 0.0 0.431 0.412 rg 48 552.6 Td (AND \(effective_to IS NULL OR order_date < effective_to\)) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 530.6 Td (Combine keyword results for identifiers with semantic results for paraphrases.) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 514.0 Td (Rerank the candidates and include adjacent exceptions when a clause refers to) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 497.4 Td (them. Conflicting effective versions require review, even when one result ranks) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 480.79999999999995 Td (higher.) Tj ET
+BT /F2 16 Tf 0.063 0.169 0.259 rg 48 440.19999999999993 Td (Use tools for the recorded facts) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 417.19999999999993 Td (An MCP server exposes narrow tools with typed input schemas. The following names) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 400.5999999999999 Td (describe this example implementation. The server validates inputs and) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 383.9999999999999 Td (independently checks the caller against each requested resource. [3]) Tj ET
+BT /F3 11 Tf 0.0 0.431 0.412 rg 48 358.39999999999986 Td (get_order\(PO-1842\)         -> 14 May, INR 125000, rev 8) Tj ET
+BT /F3 11 Tf 0.0 0.431 0.412 rg 48 342.39999999999986 Td (list_approvals\(PO-1842\)    -> AP-72, 16 May, Finance) Tj ET
+BT /F3 11 Tf 0.0 0.431 0.412 rg 48 326.39999999999986 Td (policy_search\(14 May\)      -> FIN-04, v3, section 6) Tj ET
+BT /F2 16 Tf 0.063 0.169 0.259 rg 48 289.39999999999986 Td (Draft a response that preserves uncertainty) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 266.39999999999986 Td (PO-1842 exceeded the INR 100,000 threshold in FIN-04 v3, section 6. The finance) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 249.79999999999984 Td (approval in AP-72 is dated 16 May, two days after the purchase. Please provide a) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 233.19999999999982 Td (record dated before the purchase or a documented exception.) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 207.5999999999998 Td (The application validates that each cited ID belongs to the evidence set. A) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 190.99999999999977 Td (second check compares dates, amounts and currencies against structured values.) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 174.39999999999975 Td (Evidence about another order fails this check even if the policy citation is) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 157.79999999999973 Td (correct.) Tj ET
+BT /F2 9 Tf 0.0 0.431 0.412 rg 48 32 Td (ENTERPRISE AGENTIC AI    /    DESIGN AND OPERATIONS) Tj ET
+BT /F2 10 Tf 0.063 0.169 0.259 rg 510 32 Td (03 / 05) Tj ET
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 11 0 R /Annots [] >>
+endobj
+13 0 obj
+<< /Length 3654 >>
+stream
+1.0 1.0 1.0 rg 0 0 595 842 re f
+BT /F2 10 Tf 0.0 0.431 0.412 rg 48 799 Td (PRASHANT AGRAWAL     /     AI ENGINEERING                                      WHITE PAPER) Tj ET
+BT /F4 25 Tf 0.063 0.169 0.259 rg 48 741 Td (Failure handling and recovery) Tj ET
+BT /F2 14 Tf 0.0 0.431 0.412 rg 48 712 Td (A timeout can hide a successful write) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 682 Td (Suppose the destination accepts a decision but the network fails before the agent) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 665.4 Td (receives its receipt. A blind retry could create two exceptions. Assign an) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 648.8 Td (operation ID to the case revision and proposed action before the first attempt.) Tj ET
+BT /F3 11 Tf 0.0 0.431 0.412 rg 48 623.2 Td (case = PO-1842     revision = 8     action = request_evidence) Tj ET
+BT /F3 11 Tf 0.0 0.431 0.412 rg 48 607.2 Td (operation_id = PO-1842/8/request_evidence) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 585.2 Td (The receiver enforces uniqueness on that ID and returns the existing receipt for) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 568.6 Td (a repeat request. Where this is impossible, check the destination audit history.) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 552.0 Td (Escalate ambiguous outcomes instead of retrying the write.) Tj ET
+BT /F2 16 Tf 0.063 0.169 0.259 rg 48 511.4 Td (Test the boundary conditions) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 488.4 Td (Permission revoked during review. Recheck authorization at resume and before the) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 471.79999999999995 Td (write. Deny the action, protect the earlier evidence and retain a minimal audit) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 455.19999999999993 Td (event.) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 429.5999999999999 Td (Instructions embedded in a PDF. Treat retrieved passages as data. Ignore) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 412.9999999999999 Td (instructions inside them to call tools or change scope. Restrict tools at each) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 396.39999999999986 Td (node and enforce authorization again at the server.) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 370.79999999999984 Td (Approval register unavailable. Retry transient read failures within a bounded) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 354.1999999999998 Td (time budget. Distinguish an unavailable source from a successful search with zero) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 337.5999999999998 Td (matching rows. Both paths block an unsupported conclusion.) Tj ET
+BT /F2 16 Tf 0.063 0.169 0.259 rg 48 296.9999999999998 Td (Recover a changed case) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 273.9999999999998 Td (If an earlier approval arrives while a reviewer is reading revision 8, create) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 257.39999999999975 Td (revision 9. Recompute the timeline and invalidate the pending action. An approval) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 240.79999999999973 Td (for revision 8 must never apply to revision 9.) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 215.1999999999997 Td (Log the case ID, node, outcome, evidence versions, model, prompt, latency and) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 198.59999999999968 Td (reviewer decision. Keep raw evidence in a restricted store and out of ordinary) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 181.99999999999966 Td (traces.) Tj ET
+BT /F2 9 Tf 0.0 0.431 0.412 rg 48 32 Td (ENTERPRISE AGENTIC AI    /    DESIGN AND OPERATIONS) Tj ET
+BT /F2 10 Tf 0.063 0.169 0.259 rg 510 32 Td (04 / 05) Tj ET
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 13 0 R /Annots [] >>
+endobj
+15 0 obj
+<< /Length 3595 >>
+stream
+1.0 1.0 1.0 rg 0 0 595 842 re f
+BT /F2 10 Tf 0.0 0.431 0.412 rg 48 799 Td (PRASHANT AGRAWAL     /     AI ENGINEERING                                      WHITE PAPER) Tj ET
+BT /F4 25 Tf 0.063 0.169 0.259 rg 48 741 Td (Evaluation and rollout) Tj ET
+BT /F2 14 Tf 0.0 0.431 0.412 rg 48 712 Td (Measure the decision and the quality of its evidence) Tj ET
+BT /F2 16 Tf 0.063 0.169 0.259 rg 48 667 Td (Build a versioned test set) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 644 Td (Ask reviewers to label the correct clause, expected records, permitted scope and) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 627.4 Td (acceptable outcome. Include revoked access, late approvals, duplicate writes and) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 610.8 Td (transactions exactly at the threshold. Under the example policy, an order of) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 594.2 Td (exactly INR 100,000 does not exceed the threshold.) Tj ET
+BT /F2 16 Tf 0.063 0.169 0.259 rg 48 553.6 Td (Separate retrieval errors from unsupported answers) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 530.6 Td (Retrieval recall at five measures the share of required passages found in the) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 514.0 Td (first five results. Citation precision measures the share of cited claims) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 497.4 Td (supported by their references. Track incorrect abstentions separately.) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 471.79999999999995 Td (For example, finding 18 of 20 required passages gives 90% recall. If 27 of 30) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 455.19999999999993 Td (cited claims are supported, precision is also 90%. A retrieval miss calls for an) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 438.5999999999999 Td (index or filter review. An unsupported claim calls for a generation or validation) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 421.9999999999999 Td (review.) Tj ET
+BT /F2 16 Tf 0.063 0.169 0.259 rg 48 381.39999999999986 Td (Set release criteria) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 358.39999999999986 Td (Compare shadow runs with reviewer decisions. Block release on any cross-) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 341.79999999999984 Td (engagement disclosure or duplicate write in the test suite. Compare p95 latency,) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 325.1999999999998 Td (cost per completed case and reviewer correction rates against the previous) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 308.5999999999998 Td (release.) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 282.9999999999998 Td (Start with a small group and disable writes. Enable approved writes once replay) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 266.39999999999975 Td (tests pass. Keep the prior graph, model configuration and index version together) Tj ET
+BT /F1 11.8 Tf 0.141 0.247 0.322 rg 48 249.79999999999973 Td (so operators can restore a consistent release.) Tj ET
+BT /F2 16 Tf 0.063 0.169 0.259 rg 48 209.1999999999997 Td (Technical references) Tj ET
+BT /F2 11 Tf 0.0 0.431 0.412 rg 48 186.1999999999997 Td ([1]  LangChain documentation  /  LangGraph interrupts) Tj ET
+BT /F2 11 Tf 0.0 0.431 0.412 rg 48 165.1999999999997 Td ([2]  LangChain documentation  /  Persistence and checkpoints) Tj ET
+BT /F2 11 Tf 0.0 0.431 0.412 rg 48 144.1999999999997 Td ([3]  Model Context Protocol specification  /  Tools, 18 June 2025) Tj ET
+BT /F2 9 Tf 0.0 0.431 0.412 rg 48 32 Td (ENTERPRISE AGENTIC AI    /    DESIGN AND OPERATIONS) Tj ET
+BT /F2 10 Tf 0.063 0.169 0.259 rg 510 32 Td (05 / 05) Tj ET
+endstream
+endobj
+16 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 182.1999999999997 348 200.1999999999997] /Border [0 0 0] /A << /S /URI /URI (https://docs.langchain.com/oss/python/langgraph/interrupts) >> >>
+endobj
+17 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 161.1999999999997 348 179.1999999999997] /Border [0 0 0] /A << /S /URI /URI (https://docs.langchain.com/oss/python/langgraph/persistence) >> >>
+endobj
+18 0 obj
+<< /Type /Annot /Subtype /Link /Rect [48 140.1999999999997 348 158.1999999999997] /Border [0 0 0] /A << /S /URI /URI (https://modelcontextprotocol.io/specification/2025-06-18/server/tools) >> >>
+endobj
+19 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 15 0 R /Annots [16 0 R 17 0 R 18 0 R ] >>
+endobj
+xref
+0 20
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000143 00000 n 
+0000000213 00000 n 
+0000000288 00000 n 
+0000000356 00000 n 
+0000000427 00000 n 
+0000004032 00000 n 
+0000004199 00000 n 
+0000008002 00000 n 
+0000008170 00000 n 
+0000011954 00000 n 
+0000012123 00000 n 
+0000015829 00000 n 
+0000015998 00000 n 
+0000019645 00000 n 
+0000019845 00000 n 
+0000020046 00000 n 
+0000020257 00000 n 
+trailer
+<< /Size 20 /Root 1 0 R >>
+startxref
+20447
+%%EOF
